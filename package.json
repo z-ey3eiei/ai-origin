@@ -29,7 +29,7 @@
     "@vercel/analytics": "^2.0.1",
     "@vercel/functions": "^3.10.5",
     "ai": "^7.0.157",
-    "next": "^15.5.0",
+    "next": "^15.5.29",
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
     "recharts": "^3.10.1",
